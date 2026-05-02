@@ -12078,6 +12078,7 @@
       <sprite>sprites\spr_PCSkin_HoverBat_Nyus01</sprite>
       <sprite>sprites\spr_PCSkin_HoverBat_Scribbles01</sprite>
       <sprite>sprites\spr_PCSkin_Irenepunmaster_Shadow01</sprite>
+      <sprite>sprites\spr_PCSkin_JarachiKid_Shantae01</sprite>
       <sprite>sprites\spr_PCSkin_JarachiKid_VaseLady01</sprite>
       <sprite>sprites\spr_PCSkin_Kowalth_Erdrick01</sprite>
       <sprite>sprites\spr_PCSkin_Kowalth_Orpheus01</sprite>
@@ -12822,6 +12823,8 @@
         <sprite>sprites\spr_stat_meter_head_magic</sprite>
       </sprites>
       <sprites name="text">
+        <sprite>sprites\spr_Font4x4_01</sprite>
+        <sprite>sprites\spr_Font5x5_01</sprite>
         <sprite>sprites\spr_Font1</sprite>
         <sprite>sprites\spr_Font_Hyrulian</sprite>
         <sprite>sprites\spr_Font2</sprite>
@@ -13228,6 +13231,7 @@
       <script>scripts\tile_delete_all.gml</script>
       <script>scripts\break_block.gml</script>
       <script>scripts\get_scene_ts_data.gml</script>
+      <script>scripts\update_non_empty_tiles_data.gml</script>
     </scripts>
     <scripts name="graphics">
       <script>scripts\spr_x_at_x.gml</script>
